@@ -7,10 +7,10 @@ Tiny throttle wrapper: queue a command once within a delay window. Repeats durin
 - Usage: `throt --delay 10 <cmd ...>`. Logs enqueue, skips, stale-lock cleanup, start, and finish.
 
 ## Install
-- Copy the script: `cp throt /usr/local/bin/` (or any dir in `$PATH`), `chmod +x`.
-- Homebrew (after publishing this repo):  
-  `brew install --HEAD https://raw.githubusercontent.com/<user>/<repo>/main/throt.rb`
-
+```bash
+brew tap hmepas/homebrew-throt
+brew install throt
+```
 
 ## Notes
 - Lock is keyed by the command hash; lock freshness window is `delay * 5`.
